@@ -10,6 +10,9 @@
         <mxCell id="BQG78YEllm3vs-0Ev6Jb-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Excesive stress application" vertex="1">
           <mxGeometry height="60" width="120" x="365" y="170" as="geometry" />
         </mxCell>
+        <mxCell id="G8jNDg2Heq1qTXT3dwQw-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Added step&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="300" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
